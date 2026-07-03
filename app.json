@@ -2,6 +2,7 @@
   "expo": {
     "name": "Site Punch",
     "slug": "site-punch",
+    "owner": "izhan96s-team",
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
@@ -37,6 +38,11 @@
           "cameraPermission": "Site Punch uses your camera to capture a photo at check-in and check-out."
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "79291beb-c502-4c9f-862b-3686fc32ee3d"
+      }
+    }
   }
 }
