@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Site Punch",
+    "slug": "site-punch",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#12141C"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourcompany.sitepunch",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Site Punch uses your camera to capture a photo at check-in and check-out.",
+        "NSLocationWhenInUseUsageDescription": "Site Punch uses your location to record where you checked in and out."
+      }
+    },
+    "android": {
+      "package": "com.yourcompany.sitepunch",
+      "permissions": ["CAMERA", "ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"],
+      "adaptiveIcon": {
+        "backgroundColor": "#12141C"
+      }
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Site Punch uses your location to record where you checked in and out."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Site Punch uses your camera to capture a photo at check-in and check-out."
+        }
+      ]
+    ]
+  }
+}
